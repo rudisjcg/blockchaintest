@@ -1,0 +1,58 @@
+
+
+.actions-container-btns {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 10;
+  visibility: 0;
+  height: 0px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.btn {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.actions-container-btns[data-open="true"] {
+  visibility: visible;
+  height: auto;
+  background-color: white;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid black;
+    transition: all 0.3s ease;
+}
+
+.actions-container {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+    position: relative;
+    border: 1px solid #ccc;
+    width: fit-content;
+    padding: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.actions-container:hover {
+    background-color: #f0f0f0;
+}
+
+
+.spinner {
+  width: 18px; height: 18px; border: 2px solid #999; border-top-color: transparent;
+  border-radius: 50%; display: inline-block; animation: spin 0.8s linear infinite; margin-left: 8px;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
